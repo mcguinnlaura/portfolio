@@ -139,7 +139,7 @@ export const DATA = {
         "Designed a suite of infographics and one-pagers that turn Magnolia Project's research and program data into clear, funder- and educator-ready visuals. From case studies and program-flow diagrams to syntheses of the developmental research behind the model, the pieces help make an evidence-based case for their programs.",
       technologies: ["Design", "Communications"],
       links: [
-        { type: "Infographics", href: "https://canva.link/rhnx8njz77m2yww", icon: <Icons.globe className="size-3" /> },
+        { type: "Infographics", href: "https://drive.google.com/drive/folders/1G2eQ_sdfmHqj_C0X6JeOA6t5i2Ruz4fL?usp=drive_link", icon: <Icons.globe className="size-3" /> },
         { type: "One-Pagers", href: "https://canva.link/k5onus8352jmrts", icon: <Icons.globe className="size-3" /> },
       ],
       image: "",
